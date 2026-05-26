@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1778945185038",
+    "name": "sanidhya uniyal",
+    "email": "sanidhyauniyal051@gmail.com",
+    "password": "$2b$10$9px9bAXpQUFqtMRj3QhVEuENninZShUJPz87hK7HbI.c/YhUxPd6y",
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": "1778945863130",
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "$2b$10$6d/qL9cHF3fMn32eVSaJ.OECUXnLZSconoP9FRWQocid8d/IehRxK",
+    "interests": [
+      "AI",
+      "Machine Learning"
+    ]
+  }
+]
